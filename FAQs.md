@@ -2,26 +2,36 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 
 -----------------------------------------------
 
-**1. El decorador *@Component* tiene un atributo *styleUrls* para definir los estilos que van a utilizar los componentes de dicha directiva. Es buena práctica tener archivos *.css* para cada directiva o es mejor tener un *.css* global a todo el proyecto ?**
+**1. El decorador _@Component_ tiene un atributo _styleUrls_ para definir los estilos que van a utilizar los componentes de dicha directiva. Es buena práctica tener archivos _.css_ para cada directiva o es mejor tener un _.css_ global a todo el proyecto ?**
 
 **RTAs:**
 
-**2. En la raíz del proyecto se puede tener el archivo *tsconfig.json* junto con todos los archivos *.ts* lo cual ocasionara que en la transpilación se generen allí mismo los archivos *.js* y *.js.map*. Otra estrategia es tener en la raíz del proyecto una carpeta *ts* donde estarán el *tsconfig.json* y los *.ts* y se puede indicar que la transpilación genere los archivos *.js* y *.js.map* en una carpeta *js* al lado de la carpeta *ts*. Cual de las 2 estrategias es mejor ?**
+
+**2. En la raíz del proyecto se puede tener el archivo _tsconfig.json_ junto con todos los archivos _.ts_ lo cual ocasionara que en la transpilación se generen allí mismo los archivos _.js_ y _.js.map*. Otra estrategia es tener en la raíz del proyecto una carpeta _ts_ donde estarán el _tsconfig.json_ y los _.ts_ y se puede indicar que la transpilación genere los archivos _.js_ y _.js.map_ en una carpeta _js_ al lado de la carpeta _ts*. Cual de las 2 estrategias es mejor ?**
 
 **RTAs:**
 
-**3. Cual es una adecuada estrategia de organización de los archivos del proyecto ? ej: una carpeta *components* para los *ts* que son *directivas*, otra *services* para los *servicios*, otra *model* para los *ts* que son de las *clases* y otra *view* para los *html*.**
+
+**3. Cual es una adecuada estrategia de organización de los archivos del proyecto ? ej: una carpeta _components_ para los _ts_ que son _directivas*, otra _services_ para los _servicios*, otra _model_ para los _ts_ que son de las _clases_ y otra _view_ para los _html*.**
 
 **RTAs:**
 
-**4. Los archivos dentro de la carpeta *node_modules* se consideran archivos compilados y no deberían subirse debido a que el *npm install* los crea. Esto mismo debería hacerse con los archivos *.js* y *.js.map* debido a que son generados por la transpilación ?**
+
+**4. Los archivos dentro de la carpeta _node_modules_ se consideran archivos compilados y no deberían subirse debido a que el _npm install_ los crea. Esto mismo debería hacerse con los archivos _.js_ y _.js.map_ debido a que son generados por la transpilación ?**
 
 **RTAs:**
 - o-andres-u: Pienso que los JS sí deben subirse ya que son los que utilizan las páginas HTML. Es como si se subieran los .less que tiene Loggro y no se subieran los .css. TypeScript nos ayuda a traducir código, pero el que realmente se usa es el JS.
 
-**5. Los *atributos* de las clases deberían ser públicos o privados ?**
+
+**5. Los _atributos_ de las clases deberían ser públicos o privados ?**
 
 **RTAs:**
 - o-andres-u: Pienso que debe ser lo más similar posible a la POO. TypeScript está hecho para favorecer la POO, por lo tanto deberíamos usar las mismas prácticas.
 
-6.
+
+**6. Cual es la mejor práctica de utilización de string con comilla simple ', comilla doble " o comilla ondulada ` ?**
+
+**RTAs:**
+
+
+7.
