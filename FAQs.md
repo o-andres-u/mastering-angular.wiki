@@ -29,9 +29,13 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 - o-andres-u: Pienso que debe ser lo más similar posible a la POO. TypeScript está hecho para favorecer la POO, por lo tanto deberíamos usar las mismas prácticas.
 
 
-**6.** Cual es la mejor práctica de utilización de string con comilla simple ', comilla doble " o comilla ondulada ` ?
+**6.** Cual es la mejor práctica de utilización de string con comilla simple ('), comilla doble (") o comilla ondulada (`) ?
 
 **RTAs:**
 
 
-7.
+**7.** Cuando se realiza un _import_ en un archivo _.ts_ es posible importar cada elemento o importar todos los elementos con asterisco (*). Cual es la mejor práctica ? Hay algo de malo que se haga con asterisco (*) ?
+
+** RTAs:**
+
+
