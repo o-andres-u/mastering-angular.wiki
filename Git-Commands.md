@@ -1,25 +1,35 @@
 Here are some useful commands to practice with Git.
 
+
+***
 // Para iniciar un repositorio dada una URL de un repositorio central
-git clone URL
+### git clone URL
 
+***
 // Para agregar un archivo del workspace al stage
-git add
+### git add
 
+***
 // Para saber el estado actual de los archivos y su sincronización con el repositorio
-git status
+### git status
 
+***
 // Para pasar los archivos del stage al repositorio local
-git commit
+### git commit
 
+***
 // Para pasar los archivos del repositorio local al repositorio central
-git push origin
+### git push origin
 
+***
 // Para actualizar el repositorio local y el workspace desde el repositorio central
-git pull
+### git pull
 
+***
 // Para crear un nuevo branch y hacer switch a este
-git checkout -b NOMBRE_NUEVO_BRANCH
+### git checkout -b NOMBRE_NUEVO_BRANCH
 
+***
 // Para hacer switch a este
-git checkout NOMBRE_BRANCH
+### git checkout NOMBRE_BRANCH
+
