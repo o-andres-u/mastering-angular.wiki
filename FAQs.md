@@ -22,7 +22,7 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 
 **RTAs:**
 - o-andres-u: Pienso que los JS sí deben subirse ya que son los que utilizan las páginas HTML. Es como si se subieran los .less que tiene Loggro y no se subieran los .css. TypeScript nos ayuda a traducir código, pero el que realmente se usa es el JS.
--Alejo: al igual que Oscar pienso que si se deberian de subir porque nosotros en este momento tenemos configurado el ambiente para que transpile automaticamente los ts y genere los js, pero se puede dar el caso en que no se tenga esta configuracion y al descargar el proyecto no correria adecuadamente, o quizas alguien solo quiere descargar y ejecutar.
+- Alejo: al igual que Oscar pienso que si se deberian de subir porque nosotros en este momento tenemos configurado el ambiente para que transpile automaticamente los ts y genere los js, pero se puede dar el caso en que no se tenga esta configuracion y al descargar el proyecto no correria adecuadamente, o quizas alguien solo quiere descargar y ejecutar.
 
 
 **5.** Los _atributos_ de las clases deberían ser públicos o privados ?
