@@ -10,6 +10,7 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 **2.** En la raíz del proyecto se puede tener el archivo _tsconfig.json_ junto con todos los archivos _.ts_ lo cual ocasionara que en la transpilación se generen allí mismo los archivos _.js_ y _.js.map_. Otra estrategia es tener en la raíz del proyecto una carpeta _ts_ donde estarán el _tsconfig.json_ y los _.ts_ y se puede indicar que la transpilación genere los archivos _.js_ y _.js.map_ en una carpeta _js_ al lado de la carpeta _ts_. Cual de las 2 estrategias es mejor ?
 
 **RTAs:**
+- Alejo : Para mi lo mejor seria tener una carpeta con los archivos .ts y que en la misma se generen los .js y .js.map, la opcion de generar los mismos en otra no me parece mala idea lo unico que pienso es que como por ahora apenas estamos conociendo las funcionalidades de los archivos de configuraciòn puede que tengamos algunos problemas utilizando esta configuracion a al hora de desplegar la aplicacion aunque como todo ... esto es de intentar y estrellarnos hasta cogerle el golpe.
 
 
 **3.** Cual es una adecuada estrategia de organización de los archivos del proyecto ? ej: una carpeta _components_ para los _ts_ que son _directivas*, otra _services_ para los _servicios*, otra _model_ para los _ts_ que son de las _clases_ y otra _view_ para los _html_.
@@ -21,6 +22,7 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 
 **RTAs:**
 - o-andres-u: Pienso que los JS sí deben subirse ya que son los que utilizan las páginas HTML. Es como si se subieran los .less que tiene Loggro y no se subieran los .css. TypeScript nos ayuda a traducir código, pero el que realmente se usa es el JS.
+-Alejo: al igual que Oscar pienso que si se deberian de subir porque nosotros en este momento tenemos configurado el ambiente para que transpile automaticamente los ts y genere los js, pero se puede dar el caso en que no se tenga esta configuracion y al descargar el proyecto no correria adecuadamente, o quizas alguien solo quiere descargar y ejecutar.
 
 
 **5.** Los _atributos_ de las clases deberían ser públicos o privados ?
