@@ -48,7 +48,7 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 
 ***
 
-**8.** Cual es la última versión de Angular 2? Como se instala con el npm? Como se configura en el package.json?
+**8.** Cual es la última versión de Angular 2? Como se instala con el npm? Como se configura en el package.json? Se debe importar como 'angular/core' o '@angular/core'?
 
 **RTAs:**
 
