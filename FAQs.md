@@ -5,6 +5,7 @@ Esta página es para empezar a incluir un conjunto de elementos que sean necesar
 **1.** El decorador _@Component_ tiene un atributo _styleUrls_ para definir los estilos que van a utilizar los componentes de dicha directiva. Es buena práctica tener archivos _.css_ para cada directiva o es mejor tener un _.css_ global a todo el proyecto ?
 
 **RTAs:**
+- **Pedro Luis Patrón Espitia:** Bueno, personalmente lo que hago, es tener un archivo por css por componente, de esa manera cuando hay que hacer modificaciones a los estilos se a que archivo ir, teniendo siempre cuidado de colocarles nombres de espacio a cada uno, así no colisionan los estilos para ningún componente. Así que si, es mejor tener un archivo de estilos por componente. Y un archivo de estilos base para los estilos que se comparten en toda la aplicación.
 
 ***
 
