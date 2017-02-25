@@ -10,6 +10,10 @@ Here are some useful commands to practice with Git.
 ### git add
 
 ***
+// Para agregar todos los archivos modificados al stage
+### git add .
+
+***
 // Para saber el estado actual de los archivos y su sincronización con el repositorio
 ### git status
 
