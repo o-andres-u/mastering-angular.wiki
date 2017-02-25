@@ -47,6 +47,7 @@ components y luego dentro de cada una un nuevo component por cada módulo, todo 
 
 **RTAs:**
 - o-andres-u: Pienso que debe ser lo más similar posible a la POO. TypeScript está hecho para favorecer la POO, por lo tanto deberíamos usar las mismas prácticas.
+- o-andres-u: Hice la prueba colocando los atributos como privados y se pueden acceder desde los componentes como si fueran públicos.
 - **Pedro Luis Patrón Espitia:** personas que no viene de backend no les importa mucho, pero las que si lo viene si lo son mucho. (Personal) Hay algo raro aca, en la medida se trabajé se resolverá.
 
 ***
