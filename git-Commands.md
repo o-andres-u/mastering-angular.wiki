@@ -33,3 +33,14 @@ Here are some useful commands to practice with Git.
 // Para hacer switch a este
 ### git checkout NOMBRE_BRANCH
 
+***
+// Para ver el log de los commits como una gráfica
+### git log --graph
+
+***
+// Para guardar temporalmente los archivos modificados en una caché
+### git stash
+
+***
+// Para aplicar los cambios que hay en la caché a una rama específica
+git stash apply
