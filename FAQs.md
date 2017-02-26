@@ -75,6 +75,9 @@ nombre = 'pedro';
 **RTAs:**
 - **Pedro Luis Patrón Espitia:** No sabe una diferencia clara entre las 2. La versión actual de Angular 2 es 2.4.8 y ya están sacando la 4.x.x
 
+***
+
 **9.** ¿Cuál es la diferencia entre ~ y ^ para las versiones de las dependencias?
+
 **RTAs:**
 - **o-andres-u:** En el siguiente link está la respuesta https://docs.npmjs.com/files/package.json#dependencies
